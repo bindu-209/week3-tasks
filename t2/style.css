@@ -1,0 +1,39 @@
+p {
+  color: #1e3a8a;
+}
+#main-container {
+  padding: 20px;
+  background-color: #f1f5f9;
+}
+ul, ol {
+  color: #0f766e;
+  border-left: 1px solid;
+  padding: 2px;
+}
+a[href*="http"] {
+  color: #dc2626;
+  text-decoration: underline;
+}
+button:hover {
+  background-color: #1e3a8a;
+  color: white;
+  cursor: pointer;
+}
+p::first-letter {
+  font-size: 2em;
+  font-weight: bold;
+  color: #d97706;
+}
+li:nth-child(even) {
+  background-color: #cbd5e1;
+}
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background-color: #d97706;
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 0.5em;
+}
