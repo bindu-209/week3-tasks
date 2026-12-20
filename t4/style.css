@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  text-align: center;
+  background-color: #00695c;
+  color: white;
+  padding: 20px;
+}
+h2 {
+  color: #00695c;
+  margin: 20px;
+}
+.box {
+  width: 150px;
+  height: 80px;
+  padding: 10px;
+  margin: 15px;
+  background-color: #e1f5fe;
+  border: 2px solid #0288d1;
+  text-align: center;
+}
+.static-box { position: static; }
+.relative-box {
+  position: relative;
+  top: 15px;
+  left: 30px;
+  background-color: #f8bbd0;
+}
+.float-image {
+  float: left;
+  width: 180px;
+  height: 130px;
+  margin: 10px 20px 10px 0;
+}
+.float-section {
+  padding: 20px;
+  min-height: 180px;
+}
+.layout {
+  position: relative;
+  min-height: 250px;
+  margin: 20px;
+  background-color: #f5f5f5;
+}
+.sidebar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 230px;
+  background-color: #80cbc4;
+  padding: 15px;
+  box-sizing: border-box;
+}
+.content {
+  margin-left: 200px;
+  padding: 20px;
+  background-color: #e0f2f1;
+  min-height: 210px;
+}
+.header {
+  position: sticky;
+  top: 0;
+  background-color: #263238;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 20px;
+  z-index: 10;
+}
+.scroll-content {
+  height: 900px;
+  padding: 20px;
+  background-color: #e8eaf6;
+}
